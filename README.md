@@ -1,2 +1,2 @@
-# Operation Christmas — Roz Edition
+# Operation Christmas
 No secrets will be spilled.
