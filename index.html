@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09111f">
+  <title>Operation Christmas — Roz Edition</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <main id="app">
+    <section id="boot" class="screen boot-screen">
+      <div class="terminal">
+        <div class="terminal-top"><span></span><span></span><span></span><b>J.A.R.V.I.S. // HOLIDAY SUBSYSTEM</b></div>
+        <div class="terminal-body">
+          <p class="eyebrow">SECURE CONNECTION ESTABLISHED</p>
+          <div id="boot-lines" class="boot-lines" aria-live="polite"></div>
+          <div class="progress"><i id="progress-fill"></i></div>
+          <p class="tiny">AWAITING OPERATOR AUTHORIZATION</p>
+        </div>
+      </div>
+      <div class="boot-footer">A VERY UNOFFICIAL CHRISTMAS PROTOCOL <span>v.25.12</span></div>
+    </section>
+
+    <section id="intro" class="screen intro-screen hidden">
+      <div class="stars"></div><div class="intro-grid" aria-hidden="true"></div><div class="scanline" aria-hidden="true"></div>
+      <div class="dialogue-stage">
+        <div class="jarvis-hud character" aria-label="JARVIS holographic interface">
+          <div class="hud-orbit orbit-a"></div><div class="hud-orbit orbit-b"></div>
+          <div class="hud-orbit orbit-c"></div><div class="hud-sweep"></div>
+          <div class="hud-core" aria-label="Abstract JARVIS AI core">
+            <span class="core-visual" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <i class="core-status">AI ONLINE</i>
+          </div>
+          <div class="hud-ticks"></div><div class="hud-data data-top">SYSTEM<br>INTEGRITY <b>98.7%</b></div>
+          <div class="hud-data data-bottom">HOLIDAY<br>PROTOCOL <b>STANDBY</b></div>
+        </div>
+        <div class="speech" id="speech" data-speaker="JARVIS"><div class="speech-top"><span class="speaker-dot"></span><span class="speaker" id="speaker-name">JARVIS</span><span class="speaker-role" id="speaker-role">PERSONAL ASSISTANT</span><span class="speech-live">LIVE</span></div><p id="dialogue-text" aria-live="polite"></p><div class="speech-bottom"><span class="speech-hint">ENCRYPTED CHANNEL // VOICE LINK ACTIVE</span><button id="next-line" class="text-button">CONTINUE <span>▶</span></button></div></div>
+        <div class="pixel-leo character hidden" id="leo-avatar"><img src="assets/leo.png" alt="Leo in pixel-art form"></div>
+      </div>
+      <div class="intro-bottom"><span>CONNECTION: PRIVATE</span><span>PRESS CONTINUE TO PROCEED</span></div>
+    </section>
+
+    <section id="world" class="screen world-screen hidden">
+      <header class="hud">
+        <div class="brand"><span class="brand-mark">✦</span><div><b>OPERATION CHRISTMAS</b><small>PERSONAL HOLIDAY EXPERIENCE · ROZ</small></div></div>
+        <div class="countdown"><button id="director-preview" class="director-preview hidden" type="button">DIRECTOR VIEW</button><button id="music-toggle" class="music-toggle" aria-pressed="true">♫ SOUND ON</button><small id="countdown-label">CHRISTMAS ARRIVES IN</small><div class="time-grid"><span><b id="days">00</b><i>DAYS</i></span><span><b id="hours">00</b><i>HRS</i></span><span><b id="minutes">00</b><i>MIN</i></span><span><b id="seconds">00</b><i>SEC</i></span></div></div>
+      </header>
+      <div class="world-heading"><p class="eyebrow">A LITTLE WORLD, MADE WITH YOU IN MIND</p><h1>For someone <em id="recipient-title">special</em><span> ✧</span></h1><p>Take your time. A few things will make sense when the time is right.</p></div>
+      <div class="scene" id="scene">
+        <div class="moon"><span class="moon-halo"></span></div><div class="aurora" aria-hidden="true"></div><div class="distant-lights" aria-hidden="true"></div>
+        <div class="village" aria-hidden="true"><div class="cabin cabin-one"><i></i><b></b><span></span></div><div class="cabin cabin-two"><i></i><b></b><span></span></div><div class="cabin cabin-three"><i></i><b></b><span></span></div><div class="village-lantern lantern-one"></div><div class="village-lantern lantern-two"></div></div>
+        <div class="mountain mountain-back"></div><div class="mountain mountain-mid"></div><div class="mountain mountain-front"></div>
+        <div class="pine-line pine-left" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div class="pine-line pine-right" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="tree-glow"></div><div class="tree-rays" aria-hidden="true"></div>
+        <div class="tree" aria-label="A decorated Christmas tree"><div class="tree-star">✦</div><div class="tree-layer l1"></div><div class="tree-layer l2"></div><div class="tree-layer l3"></div><div class="tree-layer l4"></div><div class="tree-layer l5"></div><div class="tree-garland garland-one"></div><div class="tree-garland garland-two"></div><div class="tree-garland garland-three"></div><div class="trunk"></div><div class="ornament o1"></div><div class="ornament o2"></div><div class="ornament o3"></div><div class="ornament o4"></div><div class="ornament o5"></div><div class="ornament o6"></div><div class="ornament o7"></div><div class="ornament o8"></div><div class="lights"></div></div>
+        <div class="snow-ground"></div>
+        <div class="foreground-snow" aria-hidden="true"></div><div class="fireflies" aria-hidden="true"></div>
+        <button class="gift gift-one" data-gift="memory" aria-label="The Calls & Games, opens December 22"><span class="gift-box" aria-hidden="true"><i class="gift-lid"></i><i class="gift-ribbon"></i><i class="gift-bow"></i></span><small>THE CALLS & GAMES</small><i class="gift-date">TUE · DEC 22</i><i class="gift-status">AVAILABLE</i></button>
+        <button class="gift gift-two" data-gift="game" aria-label="Player Two, opens December 23"><span class="gift-box" aria-hidden="true"><i class="gift-lid"></i><i class="gift-ribbon"></i><i class="gift-bow"></i></span><small>OUR LITTLE WORLD</small><i class="gift-date">WED · DEC 23</i><i class="gift-status">OPENS WED</i></button>
+        <button class="gift gift-three" data-gift="letter" aria-label="A Note for You, opens December 24"><span class="gift-box" aria-hidden="true"><i class="gift-lid"></i><i class="gift-ribbon"></i><i class="gift-bow"></i></span><small>A NOTE FOR YOU</small><i class="gift-date">THU · DEC 24</i><i class="gift-status">OPENS THU</i></button>
+        <button class="gift gift-bonus" data-gift="reasons" aria-label="Little Reasons, opens December 24"><span class="gift-box" aria-hidden="true"><i class="gift-lid"></i><i class="gift-ribbon"></i><i class="gift-bow"></i></span><small>LITTLE REASONS</small><i class="gift-date">THU · DEC 24</i><i class="gift-status">OPENS THU</i></button>
+        <button class="gift gift-final" data-gift="final" aria-label="Christmas Day present, opens December 25"><span class="gift-box" aria-hidden="true"><i class="gift-lid"></i><i class="gift-ribbon"></i><i class="gift-bow"></i></span><small>THE LAST PRESENT</small><i class="gift-date">FRI · DEC 25</i><i class="gift-status">OPENS FRI</i></button>
+        <div class="scene-caption">✧ THE CHRISTMAS CORNER ✧</div><div class="gift-opening-flash" id="gift-flash" aria-hidden="true"></div><div class="world-leo" id="world-leo" aria-hidden="true"><img src="assets/leo.png" alt=""></div>
+      </div>
+      <footer class="world-footer"><span>MADE WITH CARE BY LEO</span><span>✦ &nbsp; EVERY PRESENT HOLDS A LITTLE SOMETHING</span></footer>
+    </section>
+  </main>
+
+  <div class="modal-backdrop hidden" id="modal">
+    <article class="modal-card">
+      <button class="close-modal" id="close-modal" aria-label="Close">×</button>
+      <p class="eyebrow" id="modal-kicker">A LITTLE SOMETHING</p>
+      <h2 id="modal-title">A memory</h2>
+      <div id="modal-content" class="modal-content"></div>
+      <button id="modal-next" class="primary-button">KEEP EXPLORING ✦</button>
+    </article>
+  </div>
+  <audio id="christmas-music" preload="auto" loop><source src="https://upload.wikimedia.org/wikipedia/commons/a/a6/We_Wish_you_a_Merry_Christmas_%28ISRC_USUAN1100369%29.mp3" type="audio/mpeg"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
