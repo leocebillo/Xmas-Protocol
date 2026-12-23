@@ -625,3 +625,161 @@
   .modal-card { max-height: 90svh; }
   .scene { height: 520px; min-height: 520px; }
 }
+
+
+
+/* Mobile dialogue layout: give the HUD, message and Leo room to breathe. */
+@media (max-width: 700px) {
+  .intro-screen {
+    min-height: 100svh;
+    height: auto;
+    padding: max(28px, env(safe-area-inset-top)) 16px
+             max(24px, env(safe-area-inset-bottom));
+    box-sizing: border-box;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  .dialogue-stage {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: min(100%, 560px);
+    min-height: 0;
+    gap: 16px;
+    margin: auto;
+    padding: 18px 0 8px;
+    box-sizing: border-box;
+  }
+
+  .jarvis-hud {
+    flex: 0 0 auto;
+    width: min(54vw, 220px);
+    height: min(54vw, 220px);
+    margin: 0;
+    align-self: center;
+  }
+
+  .hud-data {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
+  .hud-core {
+    width: 40%;
+    height: 40%;
+  }
+
+  .speech {
+    position: relative;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 560px;
+    min-height: 0;
+    padding: 20px 18px 17px;
+    box-sizing: border-box;
+    border-radius: 12px;
+  }
+
+  .speech:before,
+  .speech:after {
+    display: none;
+  }
+
+  .speech-top {
+    gap: 10px;
+    min-height: 25px;
+    padding-bottom: 12px;
+  }
+
+  .speaker {
+    font-size: 13px;
+    letter-spacing: 2px;
+  }
+
+  .speaker-role {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .speech-live {
+    font-size: 9px;
+  }
+
+  .speech p {
+    min-height: 0;
+    margin: 20px 0 22px;
+    font-size: clamp(15px, 4vw, 18px);
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+  }
+
+  .speech-bottom {
+    align-items: center;
+    gap: 12px;
+    padding-top: 14px;
+  }
+
+  .speech-hint {
+    max-width: 55%;
+    font-size: 8px;
+    line-height: 1.5;
+    letter-spacing: .7px;
+  }
+
+  .text-button {
+    flex: 0 0 auto;
+    font-size: clamp(14px, 3.8vw, 17px);
+    letter-spacing: 1.5px;
+    white-space: nowrap;
+  }
+
+  .pixel-leo {
+    position: relative;
+    display: flex;
+    flex: 0 0 auto;
+    align-self: flex-end;
+    align-items: flex-end;
+    justify-content: center;
+    width: 105px;
+    height: 145px;
+    margin: -4px 4px 0 0;
+    transform: none;
+  }
+
+  .pixel-leo img {
+    display: block;
+    width: 100px;
+    height: 145px;
+    object-fit: contain;
+    image-rendering: pixelated;
+  }
+
+  .intro-bottom {
+    position: relative;
+    inset: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    margin-top: 14px;
+    padding: 0 2px;
+    box-sizing: border-box;
+    font-size: clamp(8px, 2.2vw, 10px);
+    letter-spacing: 1px;
+  }
+}
+
+@media (max-width: 380px) {
+  .intro-screen { padding-left: 12px; padding-right: 12px; }
+  .dialogue-stage { gap: 12px; }
+  .jarvis-hud { width: 178px; height: 178px; }
+  .speech { padding: 17px 14px 15px; }
+  .speech p { font-size: 14px; line-height: 1.65; }
+  .speech-hint { font-size: 7px; }
+  .pixel-leo { width: 88px; height: 125px; }
+  .pixel-leo img { width: 86px; height: 125px; }
+}
+
